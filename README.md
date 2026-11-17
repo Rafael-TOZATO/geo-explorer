@@ -18,15 +18,32 @@
 > **Governança Técnica:** Branch protection ativa (Rulesets ativos com bloqueio de force push e exclusão)  
 > **Desafio:** DIO — Bootcamp IBM Bob (Nível Empresarial para Desenvolvedores)  
 
----
-
 ## Sobre o Projeto
 
 O **Geo-Explorer** é uma aplicação interativa desenvolvida com o suporte do IBM Bob, projetada para gerenciar e explorar trilhas de aprendizagem. A proposta central é permitir que a pessoa usuária consulte um plano de estudos por tecnologia, receba um desafio de código parametrizado pelo nível informado e gere um certificado fictício de conclusão.
 
 O projeto expõe essas três funcionalidades de duas formas: como comandos de linha de comando (CLI) e como ferramentas de um servidor MCP, permitindo que agentes de IA e outras ferramentas externas consultem trilhas, gerem desafios e emitam certificados de forma programática.
 
----
+**Rafael Ornelas Tozato**
+
+Engenharia Química | Garantia da Qualidade | Governança 4.0
+
+## 📬 CONTATOS E PERFIS
+
+💻 **PROJETOS E PORTFÓLIOS**
+* Ecossistema de Aplicativos: [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
+* H-Folio Professional: [h-folio-I0.vercel.app](https://h-folio-I0.vercel.app)
+
+🐙 **CÓDIGOS E REPOSITÓRIOS**
+* GitHub: [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+
+✍️ **ARTIGOS E PUBLICAÇÕES**
+* Medium: [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
+* Comunidade DEV: [dev.to/rafaeltozato](https://dev.to/rafaeltozato)
+
+💼 **CONTATO**
+* LinkedIn: [linkedin.com/in/rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
+* E-mail: ornelas.tozato@gmail.com
 
 ## O Que o Projeto Contém
 
@@ -56,15 +73,11 @@ geo-explorer/
 > **Governança Técnica:** Branch protection ativa (Rulesets ativos com bloqueio de force push e exclusão) 
 > **Desafio:** DIO — Bootcamp IBM Bob (Nível Empresarial para Desenvolvedores) 
 
----
-
 ## Sobre o Projeto
 
 O **Geo-Explorer** é uma aplicação interativa desenvolvida com o suporte do IBM Bob, projetada para gerenciar e explorar trilhas de aprendizagem. A proposta central é permitir que a pessoa usuária consulte um plano de estudos por tecnologia, receba um desafio de código parametrizado pelo nível informado e gere um certificado fictício de conclusão.
 
 O projeto expõe essas três funcionalidades de duas formas: como comandos de linha de comando (CLI) e como ferramentas de um servidor MCP, permitindo que agentes de IA e outras ferramentas externas consultem trilhas, gerem desafios e emitam certificados de forma programática.
-
----
 
 ## O Que o Projeto Contém
 
@@ -76,25 +89,17 @@ geo-explorer/
 ├── tests/          # Testes automatizados (Jest) para validação da lógica de negócio
 └── README.md       # Documentação institucional e técnica do projeto
 
----
-
 ## Como Executar o Projeto
 
 git clone [https://github.com/Rafael-TOZATO/geo-explorer.git](https://github.com/Rafael-TOZATO/geo-explorer.git) && cd geo-explorer && npm install && node commands/trilha.js power-bi && node commands/desafio.js power-bi Avançado && node commands/certificado.js "Seu Nome" "N8N" && npm run mcp && npm test
-
----
 
 ## Comandos de Execução (CLI)
 
 node commands/trilha.js power-bi
 
----
-
 ## Desafio
 
 node commands/desafio.js power-bi Avançado
-
----
 
 ## Certificado
 
@@ -103,23 +108,17 @@ node commands/certificado.js "Seu Nome" "N8N"
 **Trilhas disponíveis:** `ibm-bob`, `n8n`, `power-bi`
 **Níveis disponíveis:** `Iniciante`, `Intermediário`, `Avançado`
 
----
-
 ## Servidor MCP
 
 Inicia o servidor MCP (protocolo stdio), expondo as três funcionalidades acima como ferramentas (`trilha`, `desafio`, `certificado`) para agentes e clientes MCP:
 ```bash
 npm run mcp
 
----
-
 ## Como Executar os Testes
 
 O projeto usa Jest para testes unitários da lógica de negócio dos três comandos:
 ```bash
 npm test
-
----
 
 ## Melhorias Realizadas
 
@@ -130,22 +129,8 @@ Durante a revisão do projeto, foram identificados e corrigidos os seguintes pon
 - **Servidor MCP implementado:** usando `@modelcontextprotocol/sdk`, expondo as três funcionalidades como ferramentas, testado ponta a ponta com um cliente MCP real.
 - **Suite de testes automatizados:** 10 testes (Jest) cobrindo os cenários de sucesso e falha dos três comandos (trilha inexistente, nível inválido, validação case-insensitive, formatação de data).
 
----
-
 ## O Que Aprendi
 
 Um dos maiores aprendizados foi perceber como um pequeno erro de nomenclatura de arquivo (um espaço, um ponto a mais) pode derrubar silenciosamente toda a aplicação sem indicar a causa real no primeiro olhar — reforça a importância de testar cada comando manualmente antes de considerar uma etapa concluída.
 
 Trabalhar com o servidor MCP também trouxe um aprendizado técnico específico: como o protocolo usa `stdout` como canal de comunicação, qualquer `console.log` dentro da lógica de negócio corrompe as mensagens do servidor. Isso me levou a separar claramente a lógica de negócio (que apenas retorna dados) da camada de apresentação (que decide como exibir esses dados) — um princípio de design que passa a valer para os próximos projetos.
-
----
-
-## 📬 Contatos
-
-- 💼 **LinkedIn:** [rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
-- 🐙 **GitHub:** [Rafael-TOZATO](https://github.com/Rafael-TOZATO)
-- ✍️ **Medium:** [@ornelas.tozato](https://medium.com/@ornelas.tozato)
-- 🌐 **Portfólio PWA (Dev Hub):** [tozato-dev-hub.vercel.app](https://tozato-dev-hub.vercel.app)
-- 🌐 **H-Folio:** [h-folio-psi.vercel.app](https://h-folio-psi.vercel.app)
-- 🚀 **Aurora BI (Lovable):** [aurora-bi-dio.lovable.app](https://aurora-bi-dio.lovable.app)
-- 📜 **Microsoft Learn:** [Transcript](https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209/transcript/dzo2wizrzkx2853)
