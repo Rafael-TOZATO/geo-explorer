@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-geo-explorer.png" alt="Geo-Explorer Banner - Trilhas, Desafios e Certificados" width="100%">
+  <img src="1795842889707.gif" alt="Geo-Explorer — Explore, Aprenda e Evolua com IBM watsonx" title="Geo-Explorer — Explore, Aprenda e Evolua com IBM watsonx" width="100%">
 </p>
 
 <p align="center">
