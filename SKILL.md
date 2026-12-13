@@ -1,6 +1,35 @@
 ---
 name: geo-explorer-learning-path-assistant
 description: Organizes technology learning paths, creates level-calibrated practice challenges, and drafts clearly labeled educational completion records using the Geo-Explorer framework. Use when users need structured learning routes, practical exercises, or progress documentation across IBM Bob, n8n, and Power BI.
+summary: Build structured learning paths, practical challenges by skill level, and transparent learner progress records.
+version: "1.0"
+tags:
+  - learning-paths
+  - technology-education
+  - practical-challenges
+  - MCP
+  - IBM-Bob
+  - n8n
+  - Power-BI
+  - learning-progress
+  - CLI
+  - AI-agents
+keywords:
+  - trilhas de aprendizagem
+  - desafios práticos
+  - IBM Bob
+  - n8n
+  - Power BI
+  - Model Context Protocol
+  - MCP
+  - acompanhamento de estudos
+  - registro de progresso
+  - certificado demonstrativo
+use_cases:
+  - Create a structured learning path for a documented technology track.
+  - Design practical exercises calibrated to beginner, intermediate, or advanced levels.
+  - Organize learner progress and evidence without inventing completion.
+  - Explain the Geo-Explorer CLI and MCP tools to a compatible agent.
 ---
 
 # GEO-EXPLORER — Learning Path & MCP Assistant
