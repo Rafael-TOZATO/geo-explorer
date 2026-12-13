@@ -1,133 +1,145 @@
-<p align="center">
-  <img src="1795842889707.gif" alt="Geo-Explorer — Explore, Aprenda e Evolua com IBM watsonx" title="Geo-Explorer — Explore, Aprenda e Evolua com IBM watsonx" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Homologado-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Node.js-18%2B-green?style=for-the-badge&logo=nodedotjs" alt="Node.js">
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Testes-Jest-red?style=for-the-badge&logo=jest" alt="Jest">
-  <img src="https://img.shields.io/badge/Protocolo-MCP-blue?style=for-the-badge&logo=modelcontextprotocol" alt="MCP">
-  <img src="https://img.shields.io/badge/Replit-Homologado-green?style=for-the-badge&logo=replit&logoColor=white" alt="Replit Homologado">
-</p>
-
 # Geo-Explorer
 
-> **Autor:** Rafael Ornelas Tozato  
-> **Instituição:** Centro Universitário Unifatecie (Engenharia Química | 2024–2029)  
-> **Governança Técnica:** Branch protection ativa (Rulesets ativos com bloqueio de force push e exclusão)  
-> **Desafio:** DIO — Bootcamp IBM Bob (Nível Empresarial para Desenvolvedores)  
-
-## Sobre o Projeto
-
-O **Geo-Explorer** é uma aplicação interativa desenvolvida com o suporte do IBM Bob, projetada para gerenciar e explorar trilhas de aprendizagem. A proposta central é permitir que a pessoa usuária consulte um plano de estudos por tecnologia, receba um desafio de código parametrizado pelo nível informado e gere um certificado fictício de conclusão.
-
-O projeto expõe essas três funcionalidades de duas formas: como comandos de linha de comando (CLI) e como ferramentas de um servidor MCP, permitindo que agentes de IA e outras ferramentas externas consultem trilhas, gerem desafios e emitam certificados de forma programática.
-
-**Rafael Ornelas Tozato**
-
-Engenharia Química | Garantia da Qualidade | Governança 4.0
-
 <p align="center">
-  <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Hub Profissional"></a>
-  <a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Tozato AI Core"></a>
-  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Executivo-PDF-BBF7D0?style=flat-square&logo=adobeacrobatreader&logoColor=14532D&labelColor=F0FDF4" alt="Currículo Executivo"></a>
-  <a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-BAE6FD?style=flat-square&logo=linkedin&logoColor=0C4A6E&labelColor=F0F9FF" alt="LinkedIn"></a>
-  <a href="https://github.com/Rafael-TOZATO"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="GitHub"></a>
-  <br>
-  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Creator-BFDBFE?style=flat-square&logoColor=1E3A8A&labelColor=EFF6FF" alt="Agensi.io"></a>
-  <a href="https://medium.com/@ornelas.tozato"><img src="https://img.shields.io/badge/Medium-Artigos-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Medium"></a>
-  <a href="https://dev.to/rafaeltozato"><img src="https://img.shields.io/badge/DEV-Community-E2E8F0?style=flat-square&logo=devdotto&logoColor=1E293B&labelColor=F8FAFC" alt="DEV Community"></a>
-  <a href="https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209"><img src="https://img.shields.io/badge/Microsoft_Learn-Transcript-E0F2FE?style=flat-square&logo=microsoft&logoColor=0369A1&labelColor=F0F9FF" alt="Microsoft Learn"></a>
-  <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=flat-square&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
-</p>
-
-## O Que o Projeto Contém
-
-```text
-geo-explorer/
-├── data/           # Base de dados estruturada com trilhas fictícias, tecnologias e níveis
-├── commands/       # Implementação dos comandos principais (Trilha, Desafio, Certificado)
-├── mcp/            # Servidor MCP para integração com ferramentas externas e agentes
-├── tests/          # Testes automatizados (Jest) para validação da lógica de negócio
-└── README.md       # Documentação institucional e técnica do projeto
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Ativo-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Node.js-18%2B-green?style=for-the-badge&logo=nodedotjs" alt="Node.js">
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Testes-Jest-red?style=for-the-badge&logo=jest" alt="Jest">
-  <img src="https://img.shields.io/badge/Protocolo-MCP-blue?style=for-the-badge&logo=modelcontextprotocol" alt="MCP">
+  <img src="1795842889707.gif" alt="Geo-Explorer — trilhas de aprendizagem e ferramentas MCP" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=120&section=header&text=Geo-Explorer%20MCP%20Trilhas&fontSize=24&animation=fadeIn&fontColor=fff" alt="Geo-Explorer Banner" width="100%">
+  <img src="https://img.shields.io/badge/Node.js-18%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 18+">
+  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript">
+  <img src="https://img.shields.io/badge/MCP-stdio-2563EB?style=for-the-badge" alt="MCP stdio">
+  <img src="https://img.shields.io/badge/Jest-tests-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest">
+  <img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT">
 </p>
 
-# Geo-Explorer
+**Geo-Explorer** é um projeto em Node.js para consulta de trilhas tecnológicas, geração de desafios práticos por nível e organização de registros demonstrativos de conclusão. As funcionalidades estão disponíveis por linha de comando e por um servidor MCP com transporte stdio.
 
-> **Autor:** Rafael Ornelas Tozato  
-> **Instituição:** Centro Universitário Unifatecie (Engenharia Química | 2024–2029)  
-> **Governança Técnica:** Branch protection ativa (Rulesets ativos com bloqueio de force push e exclusão) 
-> **Desafio:** DIO — Bootcamp IBM Bob (Nível Empresarial para Desenvolvedores) 
+## Funcionalidades
 
-## Sobre o Projeto
+- **Consulta de trilhas:** recupera identificador, nome, descrição e níveis cadastrados.
+- **Geração de desafios:** valida a trilha e o nível e retorna uma proposta genérica de exercício.
+- **Registro demonstrativo:** formata um texto de conclusão com nome, trilha e data. Não constitui certificação oficial nem comprova aprendizagem.
+- **Integração MCP:** expõe as três operações como ferramentas para clientes MCP compatíveis.
 
-O **Geo-Explorer** é uma aplicação interativa desenvolvida com o suporte do IBM Bob, projetada para gerenciar e explorar trilhas de aprendizagem. A proposta central é permitir que a pessoa usuária consulte um plano de estudos por tecnologia, receba um desafio de código parametrizado pelo nível informado e gere um certificado fictício de conclusão.
+## Catálogo atual
 
-O projeto expõe essas três funcionalidades de duas formas: como comandos de linha de comando (CLI) e como ferramentas de um servidor MCP, permitindo que agentes de IA e outras ferramentas externas consultem trilhas, gerem desafios e emitam certificados de forma programática.
+| ID | Trilha | Descrição |
+|---|---|---|
+| `ibm-bob` | IBM Bob | Exploração de trilhas e conceitos de agentes de IA |
+| `n8n` | N8N | Automação de fluxos de trabalho |
+| `power-bi` | Power BI | Visualização de dados e inteligência de negócios |
 
-## O Que o Projeto Contém
+Os três níveis disponíveis em cada trilha são **Iniciante**, **Intermediário** e **Avançado**. O catálogo é mantido em `data/trilhas.json` e não representa um currículo completo.
 
-```text
-geo-explorer/
-├── data/           # Base de dados estruturada com trilhas fictícias, tecnologias e níveis
-├── commands/       # Implementação dos comandos principais (Trilha, Desafio, Certificado)
-├── mcp/            # Servidor MCP para integração com ferramentas externas e agentes
-├── tests/          # Testes automatizados (Jest) para validação da lógica de negócio
-└── README.md       # Documentação institucional e técnica do projeto
+## Requisitos
 
-## Como Executar o Projeto
+- Node.js 18 ou superior
+- npm
 
-git clone [https://github.com/Rafael-TOZATO/geo-explorer.git](https://github.com/Rafael-TOZATO/geo-explorer.git) && cd geo-explorer && npm install && node commands/trilha.js power-bi && node commands/desafio.js power-bi Avançado && node commands/certificado.js "Seu Nome" "N8N" && npm run mcp && npm test
+## Instalação e execução
 
-## Comandos de Execução (CLI)
+```bash
+git clone https://github.com/Rafael-TOZATO/geo-explorer.git
+cd geo-explorer
+npm install
+```
 
-node commands/trilha.js power-bi
+Consultar uma trilha:
 
-## Desafio
+```bash
+npm run trilha -- power-bi
+```
 
-node commands/desafio.js power-bi Avançado
+Gerar um desafio:
 
-## Certificado
+```bash
+npm run desafio -- power-bi Avançado
+```
 
-node commands/certificado.js "Seu Nome" "N8N"
+Gerar um registro demonstrativo:
 
-**Trilhas disponíveis:** `ibm-bob`, `n8n`, `power-bi`
-**Níveis disponíveis:** `Iniciante`, `Intermediário`, `Avançado`
+```bash
+npm run certificado -- "Nome do estudante" "Power BI"
+```
 
-## Servidor MCP
+Iniciar o servidor MCP:
 
-Inicia o servidor MCP (protocolo stdio), expondo as três funcionalidades acima como ferramentas (`trilha`, `desafio`, `certificado`) para agentes e clientes MCP:
 ```bash
 npm run mcp
+```
 
-## Como Executar os Testes
+Executar os testes:
 
-O projeto usa Jest para testes unitários da lógica de negócio dos três comandos:
 ```bash
 npm test
+```
 
-## Melhorias Realizadas
+## Ferramentas MCP
 
-Durante a revisão do projeto, foram identificados e corrigidos os seguintes pontos:
+| Ferramenta | Entradas | Resultado |
+|---|---|---|
+| `trilha` | `idTrilha` | Dados da trilha cadastrada |
+| `desafio` | `idTrilha`, `nivel` | Desafio genérico validado para a trilha e o nível |
+| `certificado` | `nomeUsuario`, `trilha` | Texto fictício de registro de conclusão |
 
-- **Correção de nomes de arquivo:** `data/trilhas. json` continha um espaço no nome e `commands/certificado.js.` tinha um ponto sobrando no final — ambos quebravam a execução dos comandos (`ENOENT` e `MODULE_NOT_FOUND`, respectivamente).
-- **Refatoração para reuso:** a lógica de negócio de cada comando foi separada da impressão em tela (`console.log`), permitindo que a mesma função seja usada tanto pela CLI quanto pelo servidor MCP sem duplicação de código.
-- **Servidor MCP implementado:** usando `@modelcontextprotocol/sdk`, expondo as três funcionalidades como ferramentas, testado ponta a ponta com um cliente MCP real.
-- **Suite de testes automatizados:** 10 testes (Jest) cobrindo os cenários de sucesso e falha dos três comandos (trilha inexistente, nível inválido, validação case-insensitive, formatação de data).
+O servidor utiliza `@modelcontextprotocol/sdk` e transporte stdio. A conexão depende de um cliente MCP compatível e de configuração no ambiente do usuário.
 
-## O Que Aprendi
+## Testes
 
-Um dos maiores aprendizados foi perceber como um pequeno erro de nomenclatura de arquivo (um espaço, um ponto a mais) pode derrubar silenciosamente toda a aplicação sem indicar a causa real no primeiro olhar — reforça a importância de testar cada comando manualmente antes de considerar uma etapa concluída.
+A suíte Jest cobre os fluxos principais de consulta de trilha, validação de nível, geração de desafio e formatação de registro demonstrativo. Os testes podem ser executados com `npm test`.
 
-Trabalhar com o servidor MCP também trouxe um aprendizado técnico específico: como o protocolo usa `stdout` como canal de comunicação, qualquer `console.log` dentro da lógica de negócio corrompe as mensagens do servidor. Isso me levou a separar claramente a lógica de negócio (que apenas retorna dados) da camada de apresentação (que decide como exibir esses dados) — um princípio de design que passa a valer para os próximos projetos.
+## Skill para agentes de IA
+
+Este repositório também disponibiliza a **GEO-EXPLORER — Learning Path & MCP Assistant**, uma habilidade baseada no formato `SKILL.md` para orientar agentes na criação de trilhas de estudo, desafios calibrados por nível e registros de progresso com integridade.
+
+- Arquivo principal: [SKILL.md](SKILL.md)
+- Referências: [references/](references/)
+
+A Skill não inicia o servidor MCP automaticamente, não acessa ferramentas locais sem conexão autorizada e não transforma o registro fictício em certificação oficial.
+
+## Estrutura
+
+```text
+geo-explorer/
+├── commands/
+│   ├── certificado.js
+│   ├── desafio.js
+│   └── trilha.js
+├── data/
+│   └── trilhas.json
+├── mcp/
+│   └── server.js
+├── references/
+│   ├── catalog-and-capabilities.md
+│   ├── integrity-and-records.md
+│   ├── learning-design.md
+│   └── mcp-and-cli-operations.md
+├── tests/
+│   ├── certificado.test.js
+│   ├── desafio.test.js
+│   └── trilha.test.js
+├── SKILL.md
+├── index.js
+└── package.json
+```
+
+## Governança e limites
+
+- O catálogo atual contém apenas as três trilhas listadas.
+- Os desafios retornados pelo código são enunciados genéricos, não avaliações automáticas.
+- O registro de certificado é fictício e não possui validação externa.
+- A Skill orienta o agente; não substitui o cliente MCP, a execução local ou a avaliação humana.
+- Não são solicitadas credenciais, chaves de API ou conexões externas para utilizar a orientação da Skill.
+
+## Autor
+
+**Rafael Ornelas Tozato**  
+Engenharia Química | Garantia da Qualidade | Governança 4.0
+
+- [GitHub](https://github.com/Rafael-TOZATO)
+- [Hub Profissional](https://rafael-tozato-hub.vercel.app/)
+- [Agensi Creator](https://www.agensi.io/creators/rafael-ornelas-tozato)
+
+## Licença
+
+Este projeto é distribuído sob a licença MIT. Consulte o arquivo de licença, se disponibilizado na raiz do repositório.
